@@ -10,7 +10,7 @@ import {
 } from 'firebase/database';
 import { db } from '../config/firebase';
 import { INITIAL_ADS } from '../data/ads';
-import { useAuth } from './AuthContext';
+import { useAuth } from './auth-context';
 
 const AdsContext = createContext();
 

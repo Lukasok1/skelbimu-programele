@@ -10,7 +10,6 @@ import {
   View,
 } from 'react-native';
 import { useAds } from '../context/AdsContext';
-import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 
 export default function AdDetailsScreen({ route, navigation }) {

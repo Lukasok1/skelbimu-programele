@@ -7,7 +7,7 @@ import {
   TouchableOpacity,
   View,
 } from 'react-native';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../context/auth-context';
 import { useTheme } from '../context/ThemeContext';
 
 export default function AuthScreen({ navigation }) {
